@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>任意门 · 链接导航</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">🚪</span>
+      <h1>任意门</h1>
+    </div>
+    <div class="header-right">
+      <input type="text" id="searchInput" class="search-box" placeholder="🔍 搜索链接...">
+    </div>
+  </header>
+
+  <section class="popular-section">
+    <h2 class="section-title">🔥 热门链接</h2>
+    <div id="popularList" class="popular-list"></div>
+  </section>
+
+  <section class="groups-section">
+    <div class="section-header">
+      <h2 class="section-title">📂 我的分组</h2>
+      <button class="btn btn-primary" id="addGroupBtn">+ 新建分组</button>
+    </div>
+    <div id="groupsList" class="groups-list"></div>
+  </section>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="modal-close" id="modalClose">&times;</span>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
